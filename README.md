@@ -34,7 +34,8 @@ User (Browser)
 | private-subnet-1 | us-east-1b | 10.0.16.0/20 | private-RT (NAT Gateway) |
 | private-subnet-2 | us-east-1c | 10.0.32.0/20 | private-RT (NAT Gateway) |
 
-![VPC resource map](images/vpc-resource-map.png)
+![VPC resource map](<img width="2940" height="1912" alt="image" src="https://github.com/user-attachments/assets/0dc5d8d4-d990-42ce-823f-690f5e46bb50" />
+)
 
 ---
 
@@ -193,11 +194,13 @@ Open `http://<proxy-public-ip>/` in a browser, fill in the form, and click **reg
 
 **Student Registration Form**
 
-![Student registration form](images/registration-form.png)
+![Student registration form](<img width="2940" height="1912" alt="image" src="https://github.com/user-attachments/assets/5566a17e-1bcb-4e2c-a4aa-0b8a29aea435" />
+)
 
 **Students List (data read back from the database)**
 
-![Students list](images/students-list.png)
+![Students list](<img width="2940" height="1912" alt="image" src="https://github.com/user-attachments/assets/d14b504e-3af8-4c2d-ae6c-6065eb19452f" />
+)
 
 ---
 
